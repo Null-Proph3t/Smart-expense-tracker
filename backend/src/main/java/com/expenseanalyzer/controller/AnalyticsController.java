@@ -88,3 +88,5 @@ public class AnalyticsController {
         return ResponseEntity.ok(analyticsService.getInsights());
     }
 }
+
+// update
